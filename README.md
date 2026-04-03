@@ -27,6 +27,10 @@ fbfe63c  Add draft content to assistant_draft.md
 05cd53e  Initial commit: add README, assistant draft, and final version files
 ```
 
+## Reference
+
+- [YouTube Video](https://www.youtube.com/watch?v=8hBEVApAMi8)
+
 ## Setup
 
 Clone the repository:
